@@ -1,0 +1,4 @@
+model,MAE,RMSE,MAPE (%)
+Seasonal Naive (baseline),123.64,221.11,7.19
+Linear Regression,71.06,97.59,4.08
+Random Forest,140.22,216.16,8.0
